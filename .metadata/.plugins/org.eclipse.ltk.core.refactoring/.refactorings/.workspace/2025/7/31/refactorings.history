@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;HbernateDemo&apos; to &apos;HibernateDay1&apos;" description="Rename resource &apos;HbernateDemo&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/HbernateDemo" name="HibernateDay1" stamp="1753816130406" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;hybernateDay3&apos; to &apos;hybernateDay3(HQL)&apos;" description="Rename resource &apos;hybernateDay3&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/hybernateDay3" name="hybernateDay3(HQL)" stamp="1753989376967" updateReferences="true"/>
+</session>
